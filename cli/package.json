@@ -1,0 +1,42 @@
+{
+  "name": "pacu-handoff-cli",
+  "version": "1.0.0",
+  "description": "PACU转运交接信息断点检测CLI工具",
+  "main": "dist/index.js",
+  "bin": {
+    "pacu-handoff": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "pacu",
+    "handoff",
+    "breakpoint",
+    "medical",
+    "spc",
+    "ewma"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "clack": "^0.1.0",
+    "commander": "^11.1.0",
+    "d3": "^7.8.5",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "eslint": "^8.56.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

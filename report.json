@@ -1,0 +1,89 @@
+{
+  "report_time": "2026-04-26T04:40:10.212Z",
+  "total_patients": 10,
+  "avg_score": 51,
+  "score_distribution": [
+    {
+      "range": "0-20",
+      "count": 0,
+      "percentage": 0
+    },
+    {
+      "range": "20-40",
+      "count": 3,
+      "percentage": 30
+    },
+    {
+      "range": "40-60",
+      "count": 3,
+      "percentage": 30
+    },
+    {
+      "range": "60-80",
+      "count": 4,
+      "percentage": 40
+    },
+    {
+      "range": "80-100",
+      "count": 0,
+      "percentage": 0
+    }
+  ],
+  "department_ranking": [
+    {
+      "rank": 1,
+      "department": "未知科室",
+      "avg_score": 51,
+      "patient_count": 10
+    }
+  ],
+  "breakpoint_type_ranking": [
+    {
+      "rank": 1,
+      "type": "time_reversal",
+      "count": 10
+    },
+    {
+      "rank": 2,
+      "type": "trend_break",
+      "count": 9
+    },
+    {
+      "rank": 3,
+      "type": "assessment_missing",
+      "count": 1
+    }
+  ],
+  "top_high_risk_patients": [
+    {
+      "rank": 1,
+      "patient_id": "P10005",
+      "score": 20,
+      "breakpoint_count": 4
+    },
+    {
+      "rank": 2,
+      "patient_id": "P10007",
+      "score": 30,
+      "breakpoint_count": 3
+    },
+    {
+      "rank": 3,
+      "patient_id": "P10002",
+      "score": 30,
+      "breakpoint_count": 3
+    },
+    {
+      "rank": 4,
+      "patient_id": "P10001",
+      "score": 50,
+      "breakpoint_count": 2
+    },
+    {
+      "rank": 5,
+      "patient_id": "P10006",
+      "score": 50,
+      "breakpoint_count": 2
+    }
+  ]
+}

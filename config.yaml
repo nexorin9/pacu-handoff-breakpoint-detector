@@ -1,0 +1,33 @@
+# PACU Handoff Breakpoint Detector - Configuration
+# 默认配置文件
+
+data:
+  # 模拟数据路径
+  anesthesia_mon_file: "data/anesthesia_mon.json"
+  pacu_assessment_file: "data/pacu_assessment.json"
+  his_billing_file: "data/his_billing.json"
+
+ewma:
+  # EWMA平滑系数 (0 < lambda <= 1)
+  lambda_param: 0.3
+  # 控制限参数
+  k: 3.0
+
+breakpoint:
+  # 节点延迟阈值（秒）
+  node_delay_threshold: 300
+  # 时间倒置阈值（秒）
+  time_reversal_threshold: 0
+
+scoring:
+  # 扣分权重
+  deductions:
+    CRITICAL: 30
+    HIGH: 20
+    MEDIUM: 10
+    LOW: 5
+    INFO: 0
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

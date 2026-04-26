@@ -1,0 +1,3776 @@
+{
+  "detect_time": "2026-04-26T12:31:58.309828",
+  "total_patients": 100,
+  "breakpoint_reports": [
+    {
+      "patient_id": "P10077",
+      "surgery_id": "S20077",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10077的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10077的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10077的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10040",
+      "surgery_id": "S20040",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10040的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10040的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10045",
+      "surgery_id": "S20045",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10045的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10045的收缩压趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10045的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10095",
+      "surgery_id": "S20095",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10095的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10095的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10095的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10042",
+      "surgery_id": "S20042",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10042的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10020",
+      "surgery_id": "S20020",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10020的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10020的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10020的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10051",
+      "surgery_id": "S20051",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10051的收缩压趋势在第40个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10051的blood_pressure_diastolic趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10051的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10051的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10011",
+      "surgery_id": "S20011",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10011的血氧饱和度趋势在第11个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10011的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10079",
+      "surgery_id": "S20079",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10079的血氧饱和度趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10079的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10041",
+      "surgery_id": "S20041",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10041的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10060",
+      "surgery_id": "S20060",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10060的心率趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10060的收缩压趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10060的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10060的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10055",
+      "surgery_id": "S20055",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10055的血氧饱和度趋势在第12个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10055的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10055的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10008",
+      "surgery_id": "S20008",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10008的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10082",
+      "surgery_id": "S20082",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10082的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10082的血氧饱和度趋势在第37个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10082的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10082的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10031",
+      "surgery_id": "S20031",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10031的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10031的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10089",
+      "surgery_id": "S20089",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10089的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10009",
+      "surgery_id": "S20009",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10009的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10009的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10005",
+      "surgery_id": "S20005",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10005的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10005的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10005的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10005的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10058",
+      "surgery_id": "S20058",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10058的收缩压趋势在第5个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10058的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10058的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10058的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10086",
+      "surgery_id": "S20086",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10086的收缩压趋势在第10个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10086的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10022",
+      "surgery_id": "S20022",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10022的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10022的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10064",
+      "surgery_id": "S20064",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10064的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10000",
+      "surgery_id": "S20000",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10000的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10097",
+      "surgery_id": "S20097",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10097的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10097的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10097的anesthesia_start时间晚于surgery_start，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10097的anesthesia_end时间晚于out_or，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10012",
+      "surgery_id": "S20012",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10012的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10049",
+      "surgery_id": "S20049",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10049的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10049的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10093",
+      "surgery_id": "S20093",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10093的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10093的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10019",
+      "surgery_id": "S20019",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10019的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10019的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10007",
+      "surgery_id": "S20007",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10007的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10007的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10007的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10044",
+      "surgery_id": "S20044",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10044的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10044的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10027",
+      "surgery_id": "S20027",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10027的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10027的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10065",
+      "surgery_id": "S20065",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10065的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10065的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10088",
+      "surgery_id": "S20088",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10088的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10088的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10090",
+      "surgery_id": "S20090",
+      "total_breakpoints": 5,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10090的收缩压趋势在第1个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10090的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10090的surgery_start时间晚于surgery_end，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10090的surgery_end时间晚于anesthesia_end，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10090的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10033",
+      "surgery_id": "S20033",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10033的收缩压趋势在第28个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10033的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10033的in_pacu时间晚于or_settlement，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10067",
+      "surgery_id": "S20067",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10067的respiratory_rate趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10067的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10039",
+      "surgery_id": "S20039",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10039的收缩压趋势在第41个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10039的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10010",
+      "surgery_id": "S20010",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10010的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10010的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10062",
+      "surgery_id": "S20062",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10062的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10062的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10062的PACU入室评估单缺失必要字段：blood_pressure_systolic"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10036",
+      "surgery_id": "S20036",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10036的心率趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10036的blood_pressure_diastolic趋势在第17个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10036的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10052",
+      "surgery_id": "S20052",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10052的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10052的血氧饱和度趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10052的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10085",
+      "surgery_id": "S20085",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10085的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10023",
+      "surgery_id": "S20023",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10023的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10023的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10043",
+      "surgery_id": "S20043",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10043的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10054",
+      "surgery_id": "S20054",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10054的血氧饱和度趋势在第20个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10054的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10025",
+      "surgery_id": "S20025",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10025的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10018",
+      "surgery_id": "S20018",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10018的血氧饱和度趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10018的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10013",
+      "surgery_id": "S20013",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10013的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10013的血氧饱和度趋势在第49个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10013的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10015",
+      "surgery_id": "S20015",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10015的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10003",
+      "surgery_id": "S20003",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10003的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10002",
+      "surgery_id": "S20002",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10002的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10002的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10002的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10074",
+      "surgery_id": "S20074",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10074的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10074的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10081",
+      "surgery_id": "S20081",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10081的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10016",
+      "surgery_id": "S20016",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10016的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10046",
+      "surgery_id": "S20046",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10046的心率趋势在第39个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10046的收缩压趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10046的血氧饱和度趋势在第41个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10046的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10061",
+      "surgery_id": "S20061",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10061的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10063",
+      "surgery_id": "S20063",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10063的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10098",
+      "surgery_id": "S20098",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10098的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10098的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10098的PACU入室评估单缺失必要字段：gcs"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10075",
+      "surgery_id": "S20075",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10075的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10075的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10092",
+      "surgery_id": "S20092",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10092的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10056",
+      "surgery_id": "S20056",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10056的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10056的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10001",
+      "surgery_id": "S20001",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10001的收缩压趋势在第1个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10001的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10034",
+      "surgery_id": "S20034",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10034的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10034的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10053",
+      "surgery_id": "S20053",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10053的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10083",
+      "surgery_id": "S20083",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10083的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10006",
+      "surgery_id": "S20006",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10006的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10006的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10099",
+      "surgery_id": "S20099",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10099的血氧饱和度趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10099的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10072",
+      "surgery_id": "S20072",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10072的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10072的收缩压趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10072的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10069",
+      "surgery_id": "S20069",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10069的血氧饱和度趋势在第28个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10069的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10050",
+      "surgery_id": "S20050",
+      "total_breakpoints": 1,
+      "has_critical": false,
+      "breakpoints": [
+        {
+          "type": "node_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10050的HIS计费节点缺失：in_pacu"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10026",
+      "surgery_id": "S20026",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10026的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10032",
+      "surgery_id": "S20032",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10032的blood_pressure_diastolic趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10032的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10035",
+      "surgery_id": "S20035",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10035的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10070",
+      "surgery_id": "S20070",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10070的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10070的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10076",
+      "surgery_id": "S20076",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10076的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10080",
+      "surgery_id": "S20080",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10080的收缩压趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10080的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10080的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10078",
+      "surgery_id": "S20078",
+      "total_breakpoints": 2,
+      "has_critical": false,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10078的收缩压趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "node_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10078的HIS计费节点缺失：out_or"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10096",
+      "surgery_id": "S20096",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10096的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10096的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10059",
+      "surgery_id": "S20059",
+      "total_breakpoints": 3,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10059的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10059的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10059的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10071",
+      "surgery_id": "S20071",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10071的血氧饱和度趋势在第7个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10071的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10048",
+      "surgery_id": "S20048",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10048的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10073",
+      "surgery_id": "S20073",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10073的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10030",
+      "surgery_id": "S20030",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10030的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10030的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10084",
+      "surgery_id": "S20084",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10084的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10047",
+      "surgery_id": "S20047",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10047的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10047的PACU入室评估单缺失必要字段：blood_pressure_systolic"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10087",
+      "surgery_id": "S20087",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10087的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10087的in_pacu时间晚于or_settlement，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10028",
+      "surgery_id": "S20028",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10028的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10028的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10068",
+      "surgery_id": "S20068",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10068的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10029",
+      "surgery_id": "S20029",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10029的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10004",
+      "surgery_id": "S20004",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10004的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10021",
+      "surgery_id": "S20021",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10021的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10021的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10091",
+      "surgery_id": "S20091",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10091的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10091的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10038",
+      "surgery_id": "S20038",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10038的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10038的血氧饱和度趋势在第36个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10038的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10038的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10057",
+      "surgery_id": "S20057",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10057的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10057的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10066",
+      "surgery_id": "S20066",
+      "total_breakpoints": 4,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10066的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10066的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10066的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "description": "患者P10066的PACU入室评估单缺失必要字段：gcs"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10014",
+      "surgery_id": "S20014",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10014的tidal_volume趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10014的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10037",
+      "surgery_id": "S20037",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10037的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10094",
+      "surgery_id": "S20094",
+      "total_breakpoints": 2,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "description": "患者P10094的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10094的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10024",
+      "surgery_id": "S20024",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10024的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10017",
+      "surgery_id": "S20017",
+      "total_breakpoints": 1,
+      "has_critical": true,
+      "breakpoints": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "description": "患者P10017的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "patient_id": "P10077",
+      "surgery_id": "S20077",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10077的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10077的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10077的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10040",
+      "surgery_id": "S20040",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10040的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10040的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10045",
+      "surgery_id": "S20045",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10045的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10045的收缩压趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10045的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10095",
+      "surgery_id": "S20095",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10095的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10095的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10095的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10042",
+      "surgery_id": "S20042",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10042的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10020",
+      "surgery_id": "S20020",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10020的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10020的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10020的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10051",
+      "surgery_id": "S20051",
+      "score": 10,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10051的收缩压趋势在第40个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10051的blood_pressure_diastolic趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10051的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10051的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10011",
+      "surgery_id": "S20011",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10011的血氧饱和度趋势在第11个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10011的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10079",
+      "surgery_id": "S20079",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10079的血氧饱和度趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10079的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10041",
+      "surgery_id": "S20041",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10041的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10060",
+      "surgery_id": "S20060",
+      "score": 10,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10060的心率趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10060的收缩压趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10060的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10060的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10055",
+      "surgery_id": "S20055",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10055的血氧饱和度趋势在第12个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10055的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10055的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10008",
+      "surgery_id": "S20008",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10008的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10082",
+      "surgery_id": "S20082",
+      "score": 20,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10082的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10082的血氧饱和度趋势在第37个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10082的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10082的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10031",
+      "surgery_id": "S20031",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10031的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10031的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10089",
+      "surgery_id": "S20089",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10089的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10009",
+      "surgery_id": "S20009",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10009的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10009的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10005",
+      "surgery_id": "S20005",
+      "score": 20,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10005的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10005的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10005的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10005的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10058",
+      "surgery_id": "S20058",
+      "score": 10,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10058的收缩压趋势在第5个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10058的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10058的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10058的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10086",
+      "surgery_id": "S20086",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10086的收缩压趋势在第10个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10086的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10022",
+      "surgery_id": "S20022",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10022的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10022的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10064",
+      "surgery_id": "S20064",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10064的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10000",
+      "surgery_id": "S20000",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10000的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10097",
+      "surgery_id": "S20097",
+      "score": 0,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10097的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10097的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10097的anesthesia_start时间晚于surgery_start，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10097的anesthesia_end时间晚于out_or，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10012",
+      "surgery_id": "S20012",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10012的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10049",
+      "surgery_id": "S20049",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10049的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10049的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10093",
+      "surgery_id": "S20093",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10093的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10093的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10019",
+      "surgery_id": "S20019",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10019的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10019的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10007",
+      "surgery_id": "S20007",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10007的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10007的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10007的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10044",
+      "surgery_id": "S20044",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10044的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10044的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10027",
+      "surgery_id": "S20027",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10027的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10027的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10065",
+      "surgery_id": "S20065",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10065的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10065的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10088",
+      "surgery_id": "S20088",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10088的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10088的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10090",
+      "surgery_id": "S20090",
+      "score": 0,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10090的收缩压趋势在第1个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10090的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10090的surgery_start时间晚于surgery_end，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10090的surgery_end时间晚于anesthesia_end，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10090的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10033",
+      "surgery_id": "S20033",
+      "score": 20,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10033的收缩压趋势在第28个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10033的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10033的in_pacu时间晚于or_settlement，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10067",
+      "surgery_id": "S20067",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10067的respiratory_rate趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10067的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10039",
+      "surgery_id": "S20039",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10039的收缩压趋势在第41个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10039的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10010",
+      "surgery_id": "S20010",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10010的收缩压趋势在第35个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10010的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10062",
+      "surgery_id": "S20062",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10062的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10062的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10062的PACU入室评估单缺失必要字段：blood_pressure_systolic"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10036",
+      "surgery_id": "S20036",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10036的心率趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10036的blood_pressure_diastolic趋势在第17个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10036的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10052",
+      "surgery_id": "S20052",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10052的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10052的血氧饱和度趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10052的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10085",
+      "surgery_id": "S20085",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10085的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10023",
+      "surgery_id": "S20023",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10023的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10023的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10043",
+      "surgery_id": "S20043",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10043的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10054",
+      "surgery_id": "S20054",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10054的血氧饱和度趋势在第20个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10054的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10025",
+      "surgery_id": "S20025",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10025的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10018",
+      "surgery_id": "S20018",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10018的血氧饱和度趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10018的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10013",
+      "surgery_id": "S20013",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10013的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10013的血氧饱和度趋势在第49个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10013的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10015",
+      "surgery_id": "S20015",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10015的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10003",
+      "surgery_id": "S20003",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10003的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10002",
+      "surgery_id": "S20002",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10002的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10002的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10002的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10074",
+      "surgery_id": "S20074",
+      "score": 60,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10074的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10074的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10081",
+      "surgery_id": "S20081",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10081的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10016",
+      "surgery_id": "S20016",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10016的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10046",
+      "surgery_id": "S20046",
+      "score": 10,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10046的心率趋势在第39个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10046的收缩压趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10046的血氧饱和度趋势在第41个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10046的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10061",
+      "surgery_id": "S20061",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10061的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10063",
+      "surgery_id": "S20063",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10063的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10098",
+      "surgery_id": "S20098",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10098的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10098的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10098的PACU入室评估单缺失必要字段：gcs"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10075",
+      "surgery_id": "S20075",
+      "score": 60,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10075的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10075的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10092",
+      "surgery_id": "S20092",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10092的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10056",
+      "surgery_id": "S20056",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10056的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10056的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10001",
+      "surgery_id": "S20001",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10001的收缩压趋势在第1个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10001的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10034",
+      "surgery_id": "S20034",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10034的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10034的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10053",
+      "surgery_id": "S20053",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10053的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10083",
+      "surgery_id": "S20083",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10083的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10006",
+      "surgery_id": "S20006",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10006的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10006的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10099",
+      "surgery_id": "S20099",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10099的血氧饱和度趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10099的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10072",
+      "surgery_id": "S20072",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10072的心率趋势在第45个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10072的收缩压趋势在第43个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10072的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10069",
+      "surgery_id": "S20069",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10069的血氧饱和度趋势在第28个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10069的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10050",
+      "surgery_id": "S20050",
+      "score": 90,
+      "deductions": [
+        {
+          "type": "node_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10050的HIS计费节点缺失：in_pacu"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10026",
+      "surgery_id": "S20026",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10026的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10032",
+      "surgery_id": "S20032",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10032的blood_pressure_diastolic趋势在第42个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10032的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10035",
+      "surgery_id": "S20035",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10035的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10070",
+      "surgery_id": "S20070",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10070的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10070的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10076",
+      "surgery_id": "S20076",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10076的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10080",
+      "surgery_id": "S20080",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10080的收缩压趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10080的blood_pressure_diastolic趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10080的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10078",
+      "surgery_id": "S20078",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10078的收缩压趋势在第4个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "node_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10078的HIS计费节点缺失：out_or"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10096",
+      "surgery_id": "S20096",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10096的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10096的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10059",
+      "surgery_id": "S20059",
+      "score": 30,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10059的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10059的respiratory_rate趋势在第2个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10059的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10071",
+      "surgery_id": "S20071",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10071的血氧饱和度趋势在第7个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10071的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10048",
+      "surgery_id": "S20048",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10048的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10073",
+      "surgery_id": "S20073",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10073的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10030",
+      "surgery_id": "S20030",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10030的tidal_volume趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10030的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10084",
+      "surgery_id": "S20084",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10084的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10047",
+      "surgery_id": "S20047",
+      "score": 60,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10047的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10047的PACU入室评估单缺失必要字段：blood_pressure_systolic"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10087",
+      "surgery_id": "S20087",
+      "score": 40,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10087的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10087的in_pacu时间晚于or_settlement，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10028",
+      "surgery_id": "S20028",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10028的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10028的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10068",
+      "surgery_id": "S20068",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10068的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10029",
+      "surgery_id": "S20029",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10029的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10004",
+      "surgery_id": "S20004",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10004的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10021",
+      "surgery_id": "S20021",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10021的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10021的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10091",
+      "surgery_id": "S20091",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10091的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10091的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10038",
+      "surgery_id": "S20038",
+      "score": 20,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10038的收缩压趋势在第3个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10038的血氧饱和度趋势在第36个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10038的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10038的PACU入室评估单缺失必要字段：heart_rate"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10057",
+      "surgery_id": "S20057",
+      "score": 60,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10057的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10057的PACU入室评估单缺失必要字段：spo2"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10066",
+      "surgery_id": "S20066",
+      "score": 20,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10066的心率趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10066的收缩压趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10066的out_or时间晚于in_pacu，存在时间倒置"
+        },
+        {
+          "type": "assessment_missing",
+          "severity": "MEDIUM",
+          "deduction": 10,
+          "description": "患者P10066的PACU入室评估单缺失必要字段：gcs"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10014",
+      "surgery_id": "S20014",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10014的tidal_volume趋势在第44个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10014的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10037",
+      "surgery_id": "S20037",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10037的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10094",
+      "surgery_id": "S20094",
+      "score": 50,
+      "deductions": [
+        {
+          "type": "trend_break",
+          "severity": "HIGH",
+          "deduction": 20,
+          "description": "患者P10094的血氧饱和度趋势在第0个数据点出现EWMA偏离控制限"
+        },
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10094的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10024",
+      "surgery_id": "S20024",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10024的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    },
+    {
+      "patient_id": "P10017",
+      "surgery_id": "S20017",
+      "score": 70,
+      "deductions": [
+        {
+          "type": "time_reversal",
+          "severity": "CRITICAL",
+          "deduction": 30,
+          "description": "患者P10017的out_or时间晚于in_pacu，存在时间倒置"
+        }
+      ]
+    }
+  ],
+  "distribution": {
+    "total": 100,
+    "distribution": {
+      "0-20": 11,
+      "21-40": 16,
+      "41-60": 40,
+      "61-80": 32,
+      "81-100": 1
+    },
+    "average": 50.5,
+    "min": 0,
+    "max": 90
+  }
+}
